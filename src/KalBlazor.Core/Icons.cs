@@ -43,6 +43,7 @@ public static class Icons
     public const string PdfDocument = "pdf-document";
     public const string PdfBasic = "pdf-basic";
     public const string Phone = "phone";
+    public const string PowerOn = "power-on";
     public const string Plus = "plus";
     public const string Printer = "printer";
     public const string QuestionCircle = "question-circle";
